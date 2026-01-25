@@ -9,7 +9,7 @@ from Data import Data
 
 model = Model()
 data1= Data()
-data1.df= "c:/Users/USER/Videos/Science/datasets/Marketing/marketing_campaign.csv"
+data1.df= "marketing_campaign.csv"
 df= data1.df
 
 app = dash.Dash(__name__)
